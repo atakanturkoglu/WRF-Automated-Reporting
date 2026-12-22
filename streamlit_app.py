@@ -33,7 +33,14 @@ st.markdown(
 def list_archive_dates():
     if not ARCHIVE_ROOT.exists():
         return []
-    return sorted([p.name for p in ARCHIVE_ROOT.iterdir() if p.is_dir()], reverse=True)
+    # Sadece haritası (manifest.json) olan günler listelenir. Zincir erken çöktüğü
+    # günlerde Ajan8 klasöre yalnızca durum.json yazıyor — o günler listeye girerse
+    # site açılışta "manifest.json bulunamadı" hatası veriyordu.
+    return sorted(
+        [p.name for p in ARCHIVE_ROOT.iterdir()
+         if p.is_dir() and (p / "manifest.json").exists()],
+        reverse=True,
+    )
 
 
 @st.cache_data(ttl=300)
