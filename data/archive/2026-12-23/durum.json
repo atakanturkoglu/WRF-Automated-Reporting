@@ -1,0 +1,72 @@
+{
+  "tarih": "20261223",
+  "kontrol_zamani": "2026-12-23T08:55:26",
+  "genel_durum": "sorunlu",
+  "ajanlar": [
+    {
+      "job_id": "602982",
+      "durum": "COMPLETED",
+      "cikis_kodu": "0:0",
+      "gecen_sure": "00:08:54",
+      "zaman_limiti": "02:30:00",
+      "cpu_zamani": "18:59:12",
+      "submit": "2026-12-23T08:00:02",
+      "job_adi": "ajan1_indirme",
+      "ajan": "İndirme (GFS)"
+    },
+    {
+      "job_id": "602983",
+      "durum": "COMPLETED",
+      "cikis_kodu": "0:0",
+      "gecen_sure": "00:01:05",
+      "zaman_limiti": "00:55:00",
+      "cpu_zamani": "02:18:40",
+      "submit": "2026-12-23T08:00:02",
+      "job_adi": "ajan2_wps",
+      "ajan": "WPS (ungrib+metgrid)"
+    },
+    {
+      "job_id": "602984",
+      "durum": "COMPLETED",
+      "cikis_kodu": "0:0",
+      "gecen_sure": "00:07:29",
+      "zaman_limiti": "02:00:00",
+      "cpu_zamani": "15:57:52",
+      "submit": "2026-12-23T08:00:03",
+      "job_adi": "ajan3_wrf",
+      "ajan": "WRF (real+wrf.exe)"
+    },
+    {
+      "job_id": "602985",
+      "durum": "TIMEOUT",
+      "cikis_kodu": "0:0",
+      "gecen_sure": "00:30:27",
+      "zaman_limiti": "00:30:00",
+      "cpu_zamani": "2-16:57:36",
+      "submit": "2026-12-23T08:00:03",
+      "job_adi": "ajan4_viz",
+      "ajan": "Görselleştirme"
+    },
+    {
+      "job_id": "602988",
+      "durum": "COMPLETED",
+      "cikis_kodu": "0:0",
+      "gecen_sure": "00:05:38",
+      "zaman_limiti": "00:10:00",
+      "cpu_zamani": "12:01:04",
+      "submit": "2026-12-23T08:00:04",
+      "job_adi": "ajan7_temizlik",
+      "ajan": "Temizlik"
+    }
+  ],
+  "sorunlar": [
+    "Görselleştirme (job 602985): durum=TIMEOUT, çıkış kodu=0:0",
+    "Görselleştirme (job 602985): zaman limitinin %102'ini kullandı — sınıra yakın",
+    "AI Yorum: bugün hiç çalıştırılmadı (muhtemelen önceki bir ajan başarısız oldu ve zincir orada durdu)",
+    "Yayınlama: bugün hiç çalıştırılmadı (muhtemelen önceki bir ajan başarısız oldu ve zincir orada durdu)"
+  ],
+  "drive_arsiv": {
+    "gfs": "basarili",
+    "wrfout": "basarili"
+  }
+}
