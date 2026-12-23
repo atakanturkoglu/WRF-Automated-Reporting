@@ -1,7 +1,7 @@
 {
   "tarih": "20261223",
-  "kontrol_zamani": "2026-12-23T08:55:26",
-  "genel_durum": "sorunlu",
+  "kontrol_zamani": "2026-12-23T11:55:02",
+  "genel_durum": "sağlıklı",
   "ajanlar": [
     {
       "job_id": "602982",
@@ -37,36 +37,53 @@
       "ajan": "WRF (real+wrf.exe)"
     },
     {
-      "job_id": "602985",
-      "durum": "TIMEOUT",
+      "job_id": "603376",
+      "durum": "COMPLETED",
       "cikis_kodu": "0:0",
-      "gecen_sure": "00:30:27",
-      "zaman_limiti": "00:30:00",
-      "cpu_zamani": "2-16:57:36",
-      "submit": "2026-12-23T08:00:03",
+      "gecen_sure": "00:02:24",
+      "zaman_limiti": "00:25:00",
+      "cpu_zamani": "05:07:12",
+      "submit": "2026-12-23T11:49:05",
       "job_adi": "ajan4_viz",
       "ajan": "Görselleştirme"
     },
     {
-      "job_id": "602988",
+      "job_id": "603377",
       "durum": "COMPLETED",
       "cikis_kodu": "0:0",
-      "gecen_sure": "00:05:38",
+      "gecen_sure": "00:00:32",
       "zaman_limiti": "00:10:00",
-      "cpu_zamani": "12:01:04",
-      "submit": "2026-12-23T08:00:04",
+      "cpu_zamani": "01:08:16",
+      "submit": "2026-12-23T11:49:06",
+      "job_adi": "ajan5_yorum",
+      "ajan": "AI Yorum"
+    },
+    {
+      "job_id": "603378",
+      "durum": "COMPLETED",
+      "cikis_kodu": "0:0",
+      "gecen_sure": "00:00:31",
+      "zaman_limiti": "00:55:00",
+      "cpu_zamani": "01:06:08",
+      "submit": "2026-12-23T11:49:06",
+      "job_adi": "ajan6_yayinla",
+      "ajan": "Yayınlama"
+    },
+    {
+      "job_id": "603379",
+      "durum": "COMPLETED",
+      "cikis_kodu": "0:0",
+      "gecen_sure": "00:00:41",
+      "zaman_limiti": "00:10:00",
+      "cpu_zamani": "01:27:28",
+      "submit": "2026-12-23T11:49:06",
       "job_adi": "ajan7_temizlik",
       "ajan": "Temizlik"
     }
   ],
-  "sorunlar": [
-    "Görselleştirme (job 602985): durum=TIMEOUT, çıkış kodu=0:0",
-    "Görselleştirme (job 602985): zaman limitinin %102'ini kullandı — sınıra yakın",
-    "AI Yorum: bugün hiç çalıştırılmadı (muhtemelen önceki bir ajan başarısız oldu ve zincir orada durdu)",
-    "Yayınlama: bugün hiç çalıştırılmadı (muhtemelen önceki bir ajan başarısız oldu ve zincir orada durdu)"
-  ],
+  "sorunlar": [],
   "drive_arsiv": {
-    "gfs": "basarili",
+    "gfs": "atlandi",
     "wrfout": "basarili"
   }
 }
