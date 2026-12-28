@@ -1,0 +1,116 @@
+{
+  "yorum": "İstanbul genelinde önümüzdeki 48 saat boyunca hava sıcaklıklarının 6 ile 11 derece arasında seyretmesi, gece ve sabahın ilk saatlerinde ise yüksek kesimlerde termometrelerin -0.8 dereceye kadar gerilemesi bekleniyor. \n\nYağışlar esas olarak bugün sabah saatlerinde etkisini gösterecek olup; özellikle Beykoz, Sarıyer ve Sultanbeyli çevrelerinde yer yer hafif ve orta kuvvette sağanak geçişleri görülecek. Rüzgarın genellikle orta kuvvette esmesi beklenirken, kent genelinde herhangi bir gökgürültülü fırtına riski bulunmuyor. \n\nGünün ilerleyen saatlerinde yağış yerini parçalı bulutlu bir havaya bırakacağından, özellikle sabah saatlerindeki yağışa ve gece soğuğuna karşı tedbirli olmanız yeterli olacaktır.",
+  "model": "gemini-3.6-flash",
+  "ilce_yagis_one_cikanlar": [
+    {
+      "ilce": "Beykoz",
+      "zaman": "bugün sabah",
+      "mm": 5.3
+    },
+    {
+      "ilce": "Sarıyer",
+      "zaman": "bugün sabah",
+      "mm": 3.5
+    },
+    {
+      "ilce": "Sultanbeyli",
+      "zaman": "bugün sabah",
+      "mm": 3.1
+    },
+    {
+      "ilce": "Kağıthane",
+      "zaman": "bugün sabah",
+      "mm": 2.7
+    },
+    {
+      "ilce": "Şile",
+      "zaman": "bugün sabah",
+      "mm": 2.6
+    },
+    {
+      "ilce": "Kartal",
+      "zaman": "bugün sabah",
+      "mm": 2.4
+    },
+    {
+      "ilce": "Pendik",
+      "zaman": "bugün sabah",
+      "mm": 2.3
+    },
+    {
+      "ilce": "Şişli",
+      "zaman": "bugün sabah",
+      "mm": 2.1
+    }
+  ],
+  "stats": {
+    "times": [
+      "2026-12-28T00:00:00",
+      "2026-12-28T01:00:00",
+      "2026-12-28T02:00:00",
+      "2026-12-28T03:00:00",
+      "2026-12-28T04:00:00",
+      "2026-12-28T05:00:00",
+      "2026-12-28T06:00:00",
+      "2026-12-28T07:00:00",
+      "2026-12-28T08:00:00",
+      "2026-12-28T09:00:00",
+      "2026-12-28T10:00:00",
+      "2026-12-28T11:00:00",
+      "2026-12-28T12:00:00",
+      "2026-12-28T13:00:00",
+      "2026-12-28T14:00:00",
+      "2026-12-28T15:00:00",
+      "2026-12-28T16:00:00",
+      "2026-12-28T17:00:00",
+      "2026-12-28T18:00:00",
+      "2026-12-28T19:00:00",
+      "2026-12-28T20:00:00",
+      "2026-12-28T21:00:00",
+      "2026-12-28T22:00:00",
+      "2026-12-28T23:00:00",
+      "2026-12-29T00:00:00",
+      "2026-12-29T01:00:00",
+      "2026-12-29T02:00:00",
+      "2026-12-29T03:00:00",
+      "2026-12-29T04:00:00",
+      "2026-12-29T05:00:00",
+      "2026-12-29T06:00:00",
+      "2026-12-29T07:00:00",
+      "2026-12-29T08:00:00",
+      "2026-12-29T09:00:00",
+      "2026-12-29T10:00:00",
+      "2026-12-29T11:00:00",
+      "2026-12-29T12:00:00",
+      "2026-12-29T13:00:00",
+      "2026-12-29T14:00:00",
+      "2026-12-29T15:00:00",
+      "2026-12-29T16:00:00",
+      "2026-12-29T17:00:00",
+      "2026-12-29T18:00:00",
+      "2026-12-29T19:00:00",
+      "2026-12-29T20:00:00",
+      "2026-12-29T21:00:00",
+      "2026-12-29T22:00:00",
+      "2026-12-29T23:00:00",
+      "2026-12-30T00:00:00"
+    ],
+    "max_temp_c": 11.6,
+    "max_temp_time": "2026-12-29T12:00:00",
+    "min_temp_c": -0.8,
+    "min_temp_time": "2026-12-29T04:00:00",
+    "istanbul_temp_range_c": [
+      6.0,
+      10.5
+    ],
+    "max_wind_ms": 12.3,
+    "max_wind_time": "2026-12-28T01:00:00",
+    "istanbul_max_wind_ms": 7.2,
+    "max_cape_jkg": 41.0,
+    "max_cape_time": "2026-12-29T11:00:00",
+    "max_precip_interval_mm": 3.6,
+    "max_precip_time": "2026-12-28T02:00:00",
+    "domain_total_precip_max_mm": 18.8,
+    "istanbul_total_precip_mm": 2.5
+  }
+}
