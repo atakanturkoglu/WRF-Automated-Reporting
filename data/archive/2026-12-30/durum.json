@@ -1,0 +1,89 @@
+{
+  "tarih": "20261230",
+  "kontrol_zamani": "2026-12-30T09:05:54",
+  "genel_durum": "sağlıklı",
+  "ajanlar": [
+    {
+      "job_id": "612539",
+      "durum": "COMPLETED",
+      "cikis_kodu": "0:0",
+      "gecen_sure": "00:18:13",
+      "zaman_limiti": "02:30:00",
+      "cpu_zamani": "1-14:51:44",
+      "submit": "2026-12-30T08:00:03",
+      "job_adi": "ajan1_indirme",
+      "ajan": "İndirme (GFS)"
+    },
+    {
+      "job_id": "612540",
+      "durum": "COMPLETED",
+      "cikis_kodu": "0:0",
+      "gecen_sure": "00:00:47",
+      "zaman_limiti": "00:55:00",
+      "cpu_zamani": "01:40:16",
+      "submit": "2026-12-30T08:00:03",
+      "job_adi": "ajan2_wps",
+      "ajan": "WPS (ungrib+metgrid)"
+    },
+    {
+      "job_id": "612541",
+      "durum": "COMPLETED",
+      "cikis_kodu": "0:0",
+      "gecen_sure": "00:06:29",
+      "zaman_limiti": "02:00:00",
+      "cpu_zamani": "13:49:52",
+      "submit": "2026-12-30T08:00:04",
+      "job_adi": "ajan3_wrf",
+      "ajan": "WRF (real+wrf.exe)"
+    },
+    {
+      "job_id": "612542",
+      "durum": "COMPLETED",
+      "cikis_kodu": "0:0",
+      "gecen_sure": "00:04:26",
+      "zaman_limiti": "00:25:00",
+      "cpu_zamani": "09:27:28",
+      "submit": "2026-12-30T08:00:04",
+      "job_adi": "ajan4_viz",
+      "ajan": "Görselleştirme"
+    },
+    {
+      "job_id": "612543",
+      "durum": "COMPLETED",
+      "cikis_kodu": "0:0",
+      "gecen_sure": "00:01:07",
+      "zaman_limiti": "00:10:00",
+      "cpu_zamani": "02:22:56",
+      "submit": "2026-12-30T08:00:05",
+      "job_adi": "ajan5_yorum",
+      "ajan": "AI Yorum"
+    },
+    {
+      "job_id": "612544",
+      "durum": "COMPLETED",
+      "cikis_kodu": "0:0",
+      "gecen_sure": "00:00:43",
+      "zaman_limiti": "00:55:00",
+      "cpu_zamani": "01:31:44",
+      "submit": "2026-12-30T08:00:06",
+      "job_adi": "ajan6_yayinla",
+      "ajan": "Yayınlama"
+    },
+    {
+      "job_id": "612545",
+      "durum": "COMPLETED",
+      "cikis_kodu": "0:0",
+      "gecen_sure": "00:00:39",
+      "zaman_limiti": "00:15:00",
+      "cpu_zamani": "01:23:12",
+      "submit": "2026-12-30T08:00:06",
+      "job_adi": "ajan7_temizlik",
+      "ajan": "Temizlik"
+    }
+  ],
+  "sorunlar": [],
+  "drive_arsiv": {
+    "gfs": "basarisiz",
+    "wrfout": "basarisiz"
+  }
+}
