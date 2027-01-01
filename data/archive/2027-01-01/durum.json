@@ -1,0 +1,82 @@
+{
+  "tarih": "20270101",
+  "kontrol_zamani": "2027-01-01T09:33:40",
+  "genel_durum": "sorunlu",
+  "ajanlar": [
+    {
+      "job_id": "614598",
+      "durum": "COMPLETED",
+      "cikis_kodu": "0:0",
+      "gecen_sure": "00:04:59",
+      "zaman_limiti": "02:30:00",
+      "cpu_zamani": "10:37:52",
+      "submit": "2027-01-01T08:00:05",
+      "job_adi": "ajan1_indirme",
+      "ajan": "İndirme (GFS)"
+    },
+    {
+      "job_id": "614599",
+      "durum": "COMPLETED",
+      "cikis_kodu": "0:0",
+      "gecen_sure": "00:03:18",
+      "zaman_limiti": "00:55:00",
+      "cpu_zamani": "07:02:24",
+      "submit": "2027-01-01T08:00:06",
+      "job_adi": "ajan2_wps",
+      "ajan": "WPS (ungrib+metgrid)"
+    },
+    {
+      "job_id": "614600",
+      "durum": "COMPLETED",
+      "cikis_kodu": "0:0",
+      "gecen_sure": "00:06:33",
+      "zaman_limiti": "02:00:00",
+      "cpu_zamani": "13:58:24",
+      "submit": "2027-01-01T08:00:07",
+      "job_adi": "ajan3_wrf",
+      "ajan": "WRF (real+wrf.exe)"
+    },
+    {
+      "job_id": "614601",
+      "durum": "COMPLETED",
+      "cikis_kodu": "0:0",
+      "gecen_sure": "00:05:02",
+      "zaman_limiti": "00:25:00",
+      "cpu_zamani": "10:44:16",
+      "submit": "2027-01-01T08:00:08",
+      "job_adi": "ajan4_viz",
+      "ajan": "Görselleştirme"
+    },
+    {
+      "job_id": "614602",
+      "durum": "TIMEOUT",
+      "cikis_kodu": "0:0",
+      "gecen_sure": "00:10:05",
+      "zaman_limiti": "00:10:00",
+      "cpu_zamani": "21:30:40",
+      "submit": "2027-01-01T08:00:08",
+      "job_adi": "ajan5_yorum",
+      "ajan": "AI Yorum"
+    },
+    {
+      "job_id": "614604",
+      "durum": "COMPLETED",
+      "cikis_kodu": "0:0",
+      "gecen_sure": "00:00:15",
+      "zaman_limiti": "00:15:00",
+      "cpu_zamani": "00:32:00",
+      "submit": "2027-01-01T08:00:11",
+      "job_adi": "ajan7_temizlik",
+      "ajan": "Temizlik"
+    }
+  ],
+  "sorunlar": [
+    "AI Yorum (job 614602): durum=TIMEOUT, çıkış kodu=0:0",
+    "AI Yorum (job 614602): zaman limitinin %101'ini kullandı — sınıra yakın",
+    "Yayınlama: bugün hiç çalıştırılmadı (muhtemelen önceki bir ajan başarısız oldu ve zincir orada durdu)"
+  ],
+  "drive_arsiv": {
+    "gfs": "basarisiz",
+    "wrfout": "basarisiz"
+  }
+}
